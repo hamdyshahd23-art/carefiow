@@ -1,0 +1,7 @@
+<RCC>
+    <qresource prefix="/new/prefix1">
+        <file>style.qss</file>
+        <file>backlogin.jpeg</file>
+        <file>logoo.png</file>
+    </qresource>
+</RCC>

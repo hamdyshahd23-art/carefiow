@@ -1,0 +1,170 @@
+QWidget {
+    background-color: #f4f7f8;
+    color: #263746;
+    font-family: "Segoe UI", Arial, sans-serif;
+    font-size: 13px;
+}
+
+
+#loginCard {
+    background-color: #ffffff;
+    border: 1px solid #e3e9ec;
+    border-radius: 12px;
+
+
+}
+#loginPage {
+    border-image: url(:/new/prefix1/backlogin.jpeg) 0 0 0 0 stretch stretch;
+}
+
+#sidebar {
+    background-color: #19324b;
+}
+
+#brandTitle {
+    background-color: transparent;
+    color: #ffffff;
+    font-size: 19px;
+    font-weight: bold;
+}
+
+#brandSub {
+    background-color: transparent;
+    color: #b8c9d3;
+    font-size: 11px;
+}
+
+#navSection {
+    background-color: transparent;
+    color: #93a9b8;
+    font-size: 10px;
+    font-weight: bold;
+}
+
+#navBtn {
+    background-color: transparent;
+    color: #d3e0e7;
+    border: none;
+    border-radius: 8px;
+    padding: 10px 12px;
+    text-align: left;
+    font-size: 13px;
+}
+
+#navBtn:hover {
+    background-color: #29485f;
+    color: #ffffff;
+}
+
+#navBtn[active="true"] {
+    background-color: #168b89;
+    color: #ffffff;
+    font-weight: bold;
+}
+
+#topbar {
+    background-color: #ffffff;
+    border-bottom: 1px solid #e3e9ec;
+}
+
+#pageTitle {
+    background-color: transparent;
+    color: #19324b;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+#pageHint, #mutedText {
+    background-color: transparent;
+    color: #71808b;
+    font-size: 12px;
+}
+
+#card, #statCard {
+    background-color: #ffffff;
+    border: 1px solid #e3e9ec;
+    border-radius: 10px;
+}
+
+#statValue {
+    background-color: transparent;
+    color: #19324b;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+QLineEdit, QComboBox, QSpinBox {
+    background-color: #ffffff;
+    color: #263746;
+    border: 1px solid #dce4e7;
+    border-radius: 7px;
+    padding: 7px 10px;
+}
+
+QLineEdit:focus, QComboBox:focus, QSpinBox:focus {
+    border: 1px solid #168b89;
+}
+
+#primaryBtn {
+    background-color: #168b89;
+    color: #ffffff;
+    border: none;
+    border-radius: 7px;
+    padding: 8px 14px;
+    font-weight: bold;
+}
+
+#primaryBtn:hover {
+    background-color: #117a78;
+}
+
+#secondaryBtn {
+    background-color: #ffffff;
+    color: #263746;
+    border: 1px solid #dce4e7;
+    border-radius: 7px;
+    padding: 8px 12px;
+    font-weight: bold;
+}
+
+#secondaryBtn:hover {
+    background-color: #eef3f5;
+}
+
+#dangerBtn {
+    background-color: #fff0ef;
+    color: #b94c48;
+    border: 1px solid #f5d0ce;
+    border-radius: 7px;
+    padding: 8px 12px;
+    font-weight: bold;
+}
+
+#dangerBtn:hover {
+    background-color: #ffe2e0;
+}
+
+QTableWidget {
+    background-color: #ffffff;
+    alternate-background-color: #f9fbfc;
+    gridline-color: #edf1f2;
+    border: 1px solid #e3e9ec;
+    border-radius: 8px;
+}
+
+QHeaderView::section {
+    background-color: #f8fafb;
+    color: #5c6c77;
+    padding: 8px 10px;
+    border: none;
+    border-bottom: 1px solid #e3e9ec;
+    font-weight: bold;
+}
+
+QTextEdit {
+    background-color: #ffffff;
+    color: #263746;
+    border: 1px solid #e3e9ec;
+    border-radius: 8px;
+    padding: 12px;
+}

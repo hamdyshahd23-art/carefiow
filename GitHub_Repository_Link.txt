@@ -1,0 +1,10 @@
+GitHub repository (public):
+
+[ PASTE THE PUBLIC REPOSITORY URL HERE ]
+
+The repository must be public and must contain:
+  - the source files (main.cpp, mainwindow.cpp, mainwindow.h, structures.h,
+    untitled.pro, resources.qrc, style.qss, logoo.png, backlogin.jpeg)
+  - CareFlow_Project_Report.pdf
+  - CareFlow_Presentation.pdf (and the .pptx)
+  - this README.md
